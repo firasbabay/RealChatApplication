@@ -1,0 +1,17 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:realchatapplication
+    driverClassName: org.h2.Driver
+    username: firas
+    password: firas
+  jpa:
+    database-platform: org.hibernates.dialect.H2Dialect
+    hibernate:
+      ddl-auto: create-drop
+    show-sql: true
+  h2:
+    console:
+      enabled: true
+jwt:
+  secret:
+  expiration:
